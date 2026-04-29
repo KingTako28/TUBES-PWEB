@@ -1,0 +1,60 @@
+/* Membuat container full layar dan menempatkan isinya tepat di tengah */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; /* 100% tinggi layar */
+  background-color: #0f172a; /* Warna background gelap */
+}
+
+/* Membuat form menjadi bentuk kotak kecil (card) */
+.login-card {
+  background-color: #1e293b;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  width: 100%;
+  max-width: 400px; /* INI KUNCINYA: Membatasi lebar form agar seperti Facebook */
+  text-align: center;
+}
+
+.login-card h2 {
+  margin-top: 0;
+  margin-bottom: 25px;
+  color: #ffffff;
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+.login-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Mempertegas jarak tombol login */
+.login-card button {
+  margin-top: 10px;
+  font-size: 1.1rem;
+  padding: 12px;
+}
+
+/* Styling teks "Belum punya akun?" */
+.register-link {
+  margin-top: 25px;
+  font-size: 0.95rem;
+  color: #94a3b8;
+  border-top: 1px solid #334155;
+  padding-top: 20px;
+}
+
+.register-link a {
+  color: #3b82f6;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.register-link a:hover {
+  color: #60a5fa;
+  text-decoration: underline;
+}

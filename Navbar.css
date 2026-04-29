@@ -1,0 +1,138 @@
+/* Membungkus seluruh navbar */
+.navbar {
+  background-color: #1a1a1a; /* Warna hitam elegan */
+  color: white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Mengatur tata letak menjadi 3 bagian (Kiri, Tengah, Kanan) */
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 15px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px; /* Mencegah elemen saling menabrak */
+}
+
+/* KIRI: Logo */
+.navbar-logo {
+  flex: 1;
+}
+.navbar-logo h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+  background: linear-gradient(90deg, #ffffff, #94a3b8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* TENGAH: Menu Navigasi */
+.navbar-menu {
+  flex: 2; /* Memberikan porsi ruang lebih besar untuk menu di tengah */
+  display: flex;
+  gap: 35px; /* Jarak antar menu */
+  justify-content: center;
+}
+
+/* Styling dasar Link Menu */
+.navbar-menu a {
+  text-decoration: none;
+  color: #e2e8f0;
+  font-weight: 500;
+  font-size: 1rem;
+  position: relative; /* Dibutuhkan untuk efek animasi */
+  padding-bottom: 5px;
+  transition: color 0.3s ease;
+}
+
+.navbar-menu a:hover {
+  color: #60a5fa; /* Berubah menjadi biru muda saat disorot */
+}
+
+/* --- EFEK ANIMASI GARIS BAWAH MENARIK PADA MENU --- */
+.navbar-menu a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: #60a5fa; /* Warna garis bawah */
+  transition: width 0.3s ease-in-out;
+}
+
+.navbar-menu a:hover::after {
+  width: 100%; /* Garis memanjang penuh saat disorot */
+}
+
+/* KANAN: Profile & Logout */
+.navbar-right {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 15px;
+}
+
+/* --- SUSUNAN NAMA DAN ROLE --- */
+.user-info {
+  display: flex;
+  flex-direction: column;
+  text-align: right;
+  margin-right: 5px;
+}
+
+.user-name {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: white;
+  line-height: 1.2;
+}
+
+.user-role {
+  font-size: 0.75rem;
+  color: #94a3b8;
+  font-style: italic;
+  text-transform: capitalize;
+}
+
+/* --- AVATAR & TOMBOL LGOUT --- */
+.user-avatar {
+  width: 35px;
+  height: 35px;
+  background-color: #3b82f6; /* Warna biru senada */
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  box-shadow: 0 2px 5px rgba(59, 130, 246, 0.5);
+}
+
+.logout-btn {
+  background-color: #ef4444; 
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s, transform 0.1s;
+}
+
+.logout-btn:hover {
+  background-color: #dc2626;
+  transform: translateY(-2px); /* Efek tombol sedikit terangkat saat disorot */
+}
+
+.logout-btn:active {
+  transform: translateY(0);
+}

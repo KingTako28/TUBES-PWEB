@@ -1,0 +1,72 @@
+/* --- index.css --- */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: #0f172a; /* Biru dongker gelap */
+  color: #f8fafc; /* Putih keabu-abuan agar tidak menyilaukan */
+}
+
+/* Container utama untuk halaman (memberikan jarak di pinggir) */
+.page-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #ffffff;
+  font-size: 2rem;
+}
+
+/* -- STYLING FORM & INPUT GLOBAL -- */
+input, select {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  background-color: #1e293b;
+  color: white;
+  box-sizing: border-box;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #3b82f6; /* Warna biru saat diklik */
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+/* -- STYLING TOMBOL GLOBAL -- */
+button {
+  width: 100%;
+  padding: 14px;
+  background: #3b82f6; /* Biru modern */
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.1s;
+}
+
+button:hover {
+  background: #2563eb;
+}
+
+button:active {
+  transform: scale(0.98); /* Efek ditekan */
+}
+
+/* -- STYLING CARD (KARTU) -- */
+.card {
+  background-color: #1e293b;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+  border: 1px solid #334155;
+}

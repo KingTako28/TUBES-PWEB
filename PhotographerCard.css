@@ -1,0 +1,145 @@
+/* Container Utama Kartu */
+.photographer-card {
+  background-color: #1e293b;
+  border-radius: 12px;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+  border: 1px solid #334155;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Efek Hover Kartu */
+.photographer-card:hover {
+  transform: translateY(-8px);
+  border-color: #3b82f6;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.4);
+}
+
+/* Styling Gambar Profil (Lingkaran) */
+.profile-image-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.profile-image {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%; /* Bulat sempurna */
+  object-fit: cover; /* Mencegah gambar gepeng */
+  border: 3px solid #3b82f6; /* Garis tepi biru profesional */
+  background-color: #334155;
+  transition: transform 0.3s ease;
+}
+
+.photographer-card:hover .profile-image {
+  transform: scale(1.05); /* Gambar sedikit membesar saat hover */
+}
+
+/* Styling Teks Nama */
+.photographer-name {
+  margin: 0 0 8px 0;
+  color: #ffffff;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+/* Styling Rating dan Ulasan */
+.photographer-rating {
+  color: #fbbf24;
+  margin: 0 0 15px 0;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+}
+
+.review-count {
+  color: #94a3b8; /* Warna abu-abu redup untuk ulasan */
+  font-size: 0.85rem;
+  font-weight: normal;
+  margin-left: 6px;
+}
+
+/* Container Tombol Kontak (WA & Email) */
+.contact-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+/* Base Style Tombol Kontak */
+.contact-btn {
+  text-decoration: none;
+  font-size: 0.75rem;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+}
+
+/* Warna WhatsApp */
+.contact-btn.wa {
+  background-color: rgba(37, 211, 102, 0.1);
+  color: #25d366;
+  border-color: #25d366;
+}
+
+.contact-btn.wa:hover {
+  background-color: #25d366;
+  color: white;
+}
+
+/* Warna Email */
+.contact-btn.mail {
+  background-color: rgba(148, 163, 184, 0.1);
+  color: #94a3b8;
+  border-color: #475569;
+}
+
+.contact-btn.mail:hover {
+  background-color: #94a3b8;
+  color: #1e293b;
+}
+
+/* Label Harga */
+.price-label {
+  color: #94a3b8;
+  font-size: 0.85rem;
+  margin: 0 0 4px 0;
+}
+
+.photographer-price {
+  color: #10b981; /* Warna hijau sukses untuk harga */
+  font-weight: bold;
+  font-size: 1.25rem;
+  margin: 0 0 20px 0;
+}
+
+/* Tombol Pilih Utama */
+.select-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: transparent;
+  border: 2px solid #3b82f6;
+  color: #3b82f6;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Tombol Terisi Biru saat Kartu/Tombol di-hover */
+.photographer-card:hover .select-btn,
+.select-btn:hover {
+  background-color: #3b82f6;
+  color: white;
+}
